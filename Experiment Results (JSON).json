@@ -1,0 +1,286 @@
+{
+  "classical": [
+    {
+      "n_qubits": 4,
+      "method": "Linear SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 4,
+      "method": "RBF SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 4,
+      "method": "LogReg",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 4,
+      "method": "RF",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 6,
+      "method": "Linear SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 6,
+      "method": "RBF SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 6,
+      "method": "LogReg",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 6,
+      "method": "RF",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 8,
+      "method": "Linear SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 8,
+      "method": "RBF SVM",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 8,
+      "method": "LogReg",
+      "f1_mean": 1.0,
+      "f1_std": 0.0
+    },
+    {
+      "n_qubits": 8,
+      "method": "RF",
+      "f1_mean": 0.9797979797979798,
+      "f1_std": 0.0404040404040404
+    }
+  ],
+  "quantum": [
+    {
+      "n_qubits": 4,
+      "entanglement": "none",
+      "kernel_alignment": 0.7194956727589354,
+      "class_separability": 0.3768597445867152,
+      "f1_mean": 0.8993939393939394,
+      "f1_std": 0.06324748906456401,
+      "accuracy_mean": 0.9,
+      "accuracy_std": 0.06324555320336757,
+      "meyer_wallach": 5.842548667089886e-15,
+      "circuit_depth": 4,
+      "n_2q_gates": 0,
+      "total_gates": 16,
+      "noise_degradation": -0.02020202020202022,
+      "ees": 0.0,
+      "elapsed": 0.08598208427429199
+    },
+    {
+      "n_qubits": 4,
+      "entanglement": "linear",
+      "kernel_alignment": 0.32985265401911823,
+      "class_separability": -0.014524390356607873,
+      "f1_mean": 0.5423742923742922,
+      "f1_std": 0.14063763343471794,
+      "accuracy_mean": 0.5599999999999999,
+      "accuracy_std": 0.14966629547095764,
+      "meyer_wallach": 0.46483842641178974,
+      "circuit_depth": 9,
+      "n_2q_gates": 6,
+      "total_gates": 22,
+      "noise_degradation": -0.024343434343434445,
+      "ees": -0.03728172851049784,
+      "elapsed": 0.09312629699707031
+    },
+    {
+      "n_qubits": 4,
+      "entanglement": "circular",
+      "kernel_alignment": 0.31834052466315255,
+      "class_separability": 0.01529174639200578,
+      "f1_mean": 0.45091020091020095,
+      "f1_std": 0.11821758051588058,
+      "accuracy_mean": 0.48,
+      "accuracy_std": 0.09797958971132713,
+      "meyer_wallach": 0.7255684264573979,
+      "circuit_depth": 12,
+      "n_2q_gates": 8,
+      "total_gates": 24,
+      "noise_degradation": 0.07453657453657458,
+      "ees": -0.028352044255426086,
+      "elapsed": 0.09658312797546387
+    },
+    {
+      "n_qubits": 4,
+      "entanglement": "full",
+      "kernel_alignment": 0.3208470843969082,
+      "class_separability": 0.012397708589236577,
+      "f1_mean": 0.46924242424242424,
+      "f1_std": 0.11894796126042441,
+      "accuracy_mean": 0.48,
+      "accuracy_std": 0.116619037896906,
+      "meyer_wallach": 0.7425154668177197,
+      "circuit_depth": 13,
+      "n_2q_gates": 12,
+      "total_gates": 28,
+      "noise_degradation": 0.0070279720279720626,
+      "ees": -0.02153221258305725,
+      "elapsed": 0.10302591323852539
+    },
+    {
+      "n_qubits": 6,
+      "entanglement": "none",
+      "kernel_alignment": 0.553567253364433,
+      "class_separability": 0.30684689125433906,
+      "f1_mean": 0.8762626262626263,
+      "f1_std": 0.07830319057431136,
+      "accuracy_mean": 0.8800000000000001,
+      "accuracy_std": 0.07483314773547882,
+      "meyer_wallach": 8.234154099303243e-15,
+      "circuit_depth": 4,
+      "n_2q_gates": 0,
+      "total_gates": 24,
+      "noise_degradation": 0.017676767676767846,
+      "ees": 0.0,
+      "elapsed": 0.09721922874450684
+    },
+    {
+      "n_qubits": 6,
+      "entanglement": "linear",
+      "kernel_alignment": 0.1961176980813034,
+      "class_separability": -0.0163706228929112,
+      "f1_mean": 0.41196969696969693,
+      "f1_std": 0.17238281561357974,
+      "accuracy_mean": 0.42000000000000004,
+      "accuracy_std": 0.17204650534085253,
+      "meyer_wallach": 0.5235525262682726,
+      "circuit_depth": 11,
+      "n_2q_gates": 10,
+      "total_gates": 34,
+      "noise_degradation": -5.551115123125783e-17,
+      "ees": -0.02306126163116965,
+      "elapsed": 0.1160590648651123
+    },
+    {
+      "n_qubits": 6,
+      "entanglement": "circular",
+      "kernel_alignment": 0.19805105805425874,
+      "class_separability": 0.006937018804510825,
+      "f1_mean": 0.4961704961704962,
+      "f1_std": 0.12598693369698225,
+      "accuracy_mean": 0.52,
+      "accuracy_std": 0.11661903789690597,
+      "meyer_wallach": 0.6259826251214219,
+      "circuit_depth": 16,
+      "n_2q_gates": 12,
+      "total_gates": 36,
+      "noise_degradation": 0.07448995448995449,
+      "ees": -0.017644376882411272,
+      "elapsed": 0.12049293518066406
+    },
+    {
+      "n_qubits": 6,
+      "entanglement": "full",
+      "kernel_alignment": 0.19844252340229215,
+      "class_separability": 0.025669115174738667,
+      "f1_mean": 0.5895038295038295,
+      "f1_std": 0.14912259445573137,
+      "accuracy_mean": 0.6,
+      "accuracy_std": 0.1414213562373095,
+      "meyer_wallach": 0.9135973824434452,
+      "circuit_depth": 19,
+      "n_2q_gates": 30,
+      "total_gates": 54,
+      "noise_degradation": 0.10474747474747476,
+      "ees": -0.008943068412575153,
+      "elapsed": 0.15441203117370605
+    },
+    {
+      "n_qubits": 8,
+      "entanglement": "none",
+      "kernel_alignment": 0.38688530598891807,
+      "class_separability": 0.18966518006689534,
+      "f1_mean": 0.8791919191919192,
+      "f1_std": 0.03959595959595958,
+      "accuracy_mean": 0.8800000000000001,
+      "accuracy_std": 0.039999999999999994,
+      "meyer_wallach": 1.1216721995666035e-14,
+      "circuit_depth": 4,
+      "n_2q_gates": 0,
+      "total_gates": 32,
+      "noise_degradation": 0.04126262626262622,
+      "ees": 0.0,
+      "elapsed": 0.12294769287109375
+    },
+    {
+      "n_qubits": 8,
+      "entanglement": "linear",
+      "kernel_alignment": 0.1578320272544573,
+      "class_separability": -0.020953676049052305,
+      "f1_mean": 0.4696464646464646,
+      "f1_std": 0.14807977454956478,
+      "accuracy_mean": 0.48,
+      "accuracy_std": 0.14696938456699066,
+      "meyer_wallach": 0.5246294143237357,
+      "circuit_depth": 13,
+      "n_2q_gates": 14,
+      "total_gates": 46,
+      "noise_degradation": 0.021556776556776458,
+      "ees": -0.011149881352807155,
+      "elapsed": 0.1706249713897705
+    },
+    {
+      "n_qubits": 8,
+      "entanglement": "circular",
+      "kernel_alignment": 0.1552241243010996,
+      "class_separability": -0.001829561567353209,
+      "f1_mean": 0.559065934065934,
+      "f1_std": 0.16421459292529197,
+      "accuracy_mean": 0.5800000000000001,
+      "accuracy_std": 0.15999999999999998,
+      "meyer_wallach": 0.5818171752286726,
+      "circuit_depth": 20,
+      "n_2q_gates": 16,
+      "total_gates": 48,
+      "noise_degradation": 0.07733433233433218,
+      "ees": -0.0088573548630253,
+      "elapsed": 0.16391587257385254
+    },
+    {
+      "n_qubits": 8,
+      "entanglement": "full",
+      "kernel_alignment": 0.15539610457339495,
+      "class_separability": -0.008911425839913912,
+      "f1_mean": 0.511035631035631,
+      "f1_std": 0.1549865269532828,
+      "accuracy_mean": 0.52,
+      "accuracy_std": 0.15999999999999998,
+      "meyer_wallach": 0.9493209405598266,
+      "circuit_depth": 25,
+      "n_2q_gates": 56,
+      "total_gates": 88,
+      "noise_degradation": 0.15001665001664993,
+      "ees": -0.0033646669966860476,
+      "elapsed": 0.24491405487060547
+    }
+  ],
+  "meta": {
+    "n_per_class": 25,
+    "task": "DLBCL vs GTEx WB"
+  }
+}
